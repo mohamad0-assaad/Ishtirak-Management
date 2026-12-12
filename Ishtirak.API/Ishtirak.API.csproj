@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>ebf6f973-8f63-485c-963c-bb93aa2d51af</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="NLog.Web.AspNetCore" Version="6.3.0" />
+	  <PackageReference Include="NSwag.AspNetCore" Version="14.7.1" />
+	  <PackageReference Include="Scalar.AspNetCore" Version="2.20.0" />
+	  <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.0" />
+	  <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.14" />
+	  <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+	  <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+	  </PackageReference>
+    
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ishtirak.Application\Ishtirak.Application.csproj" />
+    <ProjectReference Include="..\Ishtirak.MSSQL.Data\Ishtirak.MSSQL.Data.csproj" />
+    <ProjectReference Include="..\Ishtirak.Utils\Ishtirak.Utils.csproj" />
+  </ItemGroup>
+
+</Project>

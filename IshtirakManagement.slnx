@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Ishtirak.API/Ishtirak.API.csproj" />
+  <Project Path="Ishtirak.Application/Ishtirak.Application.csproj" />
+  <Project Path="Ishtirak.Domains/Ishtirak.Domains.csproj" />
+  <Project Path="Ishtirak.MSSQL.Data/Ishtirak.MSSQL.Data.csproj" />
+  <Project Path="Ishtirak.Utils/Ishtirak.Utils.csproj" />
+</Solution>
